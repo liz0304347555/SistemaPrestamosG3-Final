@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaPrestamosG3", "SistemaPrestamosG3\SistemaPrestamosG3.csproj", "{440EF3BD-03F5-485C-9C67-EBB3BE2C0765}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Capa_Entidades", "Capa_Entidades", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		CE_Cliente.cs = CE_Cliente.cs
+		CE_Prestamo.cs = CE_Prestamo.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Capa_Datos", "Capa_Datos", "{C03676C3-3845-435C-A600-F662DDF73369}"
+	ProjectSection(SolutionItems) = preProject
+		CD_Clientes.cs = CD_Clientes.cs
+		CD_Prestamos.cs = CD_Prestamos.cs
+		Conexion.cs = Conexion.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Capa_Negocio", "Capa_Negocio", "{29BCACCE-D851-4D82-87EB-011F413B3B4D}"
+	ProjectSection(SolutionItems) = preProject
+		CN_Clientes.cs = CN_Clientes.cs
+		CN_Prestamos.cs = CN_Prestamos.cs
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Capa_Presentación", "Capa_Presentación", "{68B8FD65-C07B-426E-B63B-3945242DAA42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{440EF3BD-03F5-485C-9C67-EBB3BE2C0765}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{440EF3BD-03F5-485C-9C67-EBB3BE2C0765}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{440EF3BD-03F5-485C-9C67-EBB3BE2C0765}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{440EF3BD-03F5-485C-9C67-EBB3BE2C0765}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {06857A19-E35E-4AD2-A166-F274C6551361}
+	EndGlobalSection
+EndGlobal
